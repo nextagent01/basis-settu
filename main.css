@@ -501,6 +501,8 @@ section { padding: 112px 0; position: relative; overflow-x: clip; }
 .dot.hiphop { background: #7c5cff; }
 .dot.lock { background: #ff9d2e; }
 .dot.adult { background: var(--ink); }
+.dot.basic { background: #1fb5a8; }
+.inst-noimg { display: flex; align-items: center; justify-content: center; width: 100%; aspect-ratio: 3 / 4; background: linear-gradient(140deg, #3a1e5c, var(--pink-deep)); color: rgba(255,255,255,.85); font-weight: 900; font-size: clamp(28px, 5vw, 44px); letter-spacing: .08em; }
 .legend { display: flex; flex-wrap: wrap; gap: 18px; margin-top: 20px; font-size: 0.8rem; color: var(--text-sub); justify-content: center; }
 .legend span { display: inline-flex; align-items: center; gap: 6px; }
 .sch-note { font-size: 0.8rem; color: var(--text-sub); text-align: center; margin-top: 12px; }
